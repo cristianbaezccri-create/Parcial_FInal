@@ -1,5 +1,9 @@
 # Almacén La Económica - Control de Inventario (Caso 4)
 
+**Autor:** Cristian Oscar Baez Mota  
+**Matrícula:** 2026-1169  
+**Carrera:** Ingeniería de Software (3.er semestre) — Universidad Central del Este (UCE)
+
 Aplicación de escritorio en **C# (Windows Forms)** desarrollada en Visual Studio para el registro de productos, control de entradas y salidas de inventario, cálculo del valor total en existencia y alertas de stock mínimo.
 
 ## Funcionalidades
